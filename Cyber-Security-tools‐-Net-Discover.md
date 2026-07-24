@@ -12,7 +12,7 @@ sudo netdiscover -r
 
 # Usage: netdiscover [-i device] [-r range | -l file | -p] [-m file] [-F filter] [-s time] [-c count] [-n node] [-dfPLNS]
 *   -i device: your network device
-*   -r range: scan a given range instead of auto scan. 192.168.6.0/24,/16,/8
+*   -r range: scan a given range instead of auto scan. 10.0.2.15/24,/16,/8
 *   -l file: scan the list of ranges contained into the given file
 *   -p passive mode: do not send anything, only sniff
 *   -m file: scan a list of known MACs and host names
