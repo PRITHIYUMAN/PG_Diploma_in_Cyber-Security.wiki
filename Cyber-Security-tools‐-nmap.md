@@ -38,4 +38,15 @@ T2-
 T3-
 T4-Time faster
 
+##flags 
+
+-sV | Detect service/version running on open ports
+-sC | Run default safe scripts (banner grabbing, etc.)
+-O | OS detection (needs root/sudo)
+-A | Aggressive scan = -sV -sC -O + traceroute
+-Pn | Skip host discovery (treat host as up)
+-v | Verbose output
+
+
+
 
