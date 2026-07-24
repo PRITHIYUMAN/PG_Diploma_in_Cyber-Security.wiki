@@ -24,6 +24,8 @@ nmap -p 1-1000 10.0.2.15
 nmap -p- 10.0.2.15
 
 sudo nmap -A -T4 -oN metasploitable_scan.txt 10.0.2.15 (open ports, versions, OS guess, and saves output — perfect)
+<img width="853" height="202" alt="image" src="https://github.com/user-attachments/assets/5008d0d7-24e2-4fdb-97ab-609200e7b8ce" />
+
 
 ## Scan types worth knowing
 
