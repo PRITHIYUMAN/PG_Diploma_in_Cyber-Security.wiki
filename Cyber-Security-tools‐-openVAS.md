@@ -12,3 +12,7 @@ OpenVAS (now called Greenbone Vulnerability Manager / GVM) is the free, open-sou
 
 ## OpenVAS vs Nessus — quick comparison:
 <img width="851" height="433" alt="image" src="https://github.com/user-attachments/assets/f02630e5-7ba5-4123-9fdf-4decec277cab" />
+
+## installization
+<img width="1912" height="817" alt="image" src="https://github.com/user-attachments/assets/b51f8bed-d385-412b-9069-e352b762daa3" />
+
