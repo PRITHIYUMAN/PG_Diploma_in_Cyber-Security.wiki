@@ -10,7 +10,8 @@ sudo netdiscover -i eth0
 sudo netdiscover -r 
 
 
-# Usage: netdiscover [-i device] [-r range | -l file | -p] [-m file] [-F filter] [-s time] [-c count] [-n node] [-dfPLNS]
+# Usage:
+*    netdiscover [-i device] [-r range | -l file | -p] [-m file] [-F filter] [-s time] [-c count] [-n node] [-dfPLNS]
 *   -i device: your network device
 *   -r range: scan a given range instead of auto scan. 10.0.2.15/24,/16,/8
 *   -l file: scan the list of ranges contained into the given file
