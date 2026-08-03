@@ -12,5 +12,5 @@ Every network communication ultimately comes down to a socket — an endpoint de
 
 ## Useful flags
 
-
+<img width="896" height="486" alt="Screenshot 2026-08-03 190150" src="https://github.com/user-attachments/assets/30d42c6d-5a36-4e57-b3e8-5e08120f829a" />
 
